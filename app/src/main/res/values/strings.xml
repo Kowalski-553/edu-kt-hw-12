@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">edu-kt-hw-12</string>
+    <string name="ruler_idle">Коснитесь карты, чтобы измерить расстояние от вас до точки</string>
+    <string name="ruler_waiting_location">Определяю ваше местоположение…</string>
+    <string name="ruler_need_permission">Нужен доступ к геолокации, иначе линию от вас не построить</string>
+    <string name="ruler_distance">Расстояние по прямой: %1$s</string>
+    <string name="ruler_details">От: %1$s\nДо: %2$s</string>
+    <string name="ruler_no_location">Местоположение недоступно: включите геолокацию на устройстве</string>
+
+    <string name="action_my_location">Я на карте</string>
+    <string name="action_reset">Сбросить</string>
+    <string name="action_grant_location">Разрешить доступ</string>
+
+</resources>
